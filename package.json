@@ -1,12 +1,16 @@
 {
-  "name": "newproject",
+  "name": "techmarket-app",
   "version": "1.0.0",
+  "description": "TechMarket - Интернет-магазин электроники",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "cd TechMarket && npm install && npm run build",
+    "start": "cd TechMarket && npm start",
+    "dev": "cd TechMarket && npm start",
+    "install-deps": "cd TechMarket && npm install"
   },
-  "keywords": [],
+  "keywords": ["react", "typescript", "ecommerce", "techmarket"],
   "author": "",
-  "license": "ISC",
-  "description": ""
+  "license": "ISC"
 }
